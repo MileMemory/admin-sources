@@ -24,10 +24,10 @@ JURCA,JURCA,0,MJ-4 Shadow,MJ4,L,L,P,1,,,,,,,,,,,,
 JURCA,JURCA,1,Shadow,MJ4,L,L,P,1,,,,,,,,,,,,,MJ-4 Shadow
 JURCA,JURCA,0,MJ-10 Spit,MJ10,L,L,P,1,,,,,,,,,,,,
 JURCA,JURCA,1,Spit,MJ10,L,L,P,1,,,,,,,,,,,,,MJ-10 Spit
-JURCA,JURCA,0,MJ-2 Temp�te,MJ2,L,L,P,1,,,,,,,,,,,,
-JURCA,JURCA,1,MJ-22 Temp�te,MJ2,L,L,P,1,,,,,,,,,,,,,MJ-2 Temp�te
-JURCA,JURCA,1,MJ-20 Temp�te,MJ2,L,L,P,1,,,,,,,,,,,,,MJ-2 Temp�te
-JURCA,JURCA,1,Temp�te,MJ2,L,L,P,1,,,,,,,,,,,,,MJ-2 Temp�te
+JURCA,JURCA,0,MJ-2 Tempête,MJ2,L,L,P,1,,,,,,,,,,,,
+JURCA,JURCA,1,MJ-22 Tempête,MJ2,L,L,P,1,,,,,,,,,,,,,MJ-2 Tempête
+JURCA,JURCA,1,MJ-20 Tempête,MJ2,L,L,P,1,,,,,,,,,,,,,MJ-2 Tempête
+JURCA,JURCA,1,Tempête,MJ2,L,L,P,1,,,,,,,,,,,,,MJ-2 Tempête
 JURCA,JURCA,0,MJ-12 P-40,MJ12,L,L,P,1,,,,,,,,,,,,
 JURCA,JURCA,1,P-40,MJ12,L,L,P,1,,,,,,,,,,,,,MJ-12 P-40
 JURCA,JURCA,0,Messerschmitt Bf-109 Replica,MJ90,L,L,P,1,,,,,,,,,,,,
@@ -154,8 +154,8 @@ PIPER,PIPER,1,PA-28-151 Cherokee Warrior,P28A,L,L,P,1,Lycoming O-360-A4A,Lycomin
 PIPER,PIPER,0,PA-28S,P28S,L,L,P,1,Lycoming O-320-D2A,Lycoming,O-320-D2A,160,7.10,9.14,2.23,465,14300,123,3,
 PIPER,PIPER,1,PA-28R-201T Turbo Arrow,P28S,L,L,P,1,Lycoming O-320-D2A,Lycoming,O-320-D2A,160,7.10,9.14,2.23,465,14300,123,3,,PA-28S
 PIPER,PIPER,1,PA-28R-201T Turbo Arrow 3,P28S,L,L,P,1,Lycoming O-320-D2A,Lycoming,O-320-D2A,160,7.10,9.14,2.23,465,14300,123,3,,PA-28S
-PIPER,PIPER,0,PA-28R-300 Pill�n,PILL,L,L,P,1,,,,,,,,,,,,
-PIPER,PIPER,1,Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,PA-28R-300 Pill�n
+PIPER,PIPER,0,PA-28R-300 Pillán,PILL,L,L,P,1,,,,,,,,,,,,
+PIPER,PIPER,1,Pillán,PILL,L,L,P,1,,,,,,,,,,,,,PA-28R-300 Pillán
 PIPER,PIPER,0,PA-38 Tomahawk,PA38,L,L,P,1,,,,,,,,,,,,
 PIPER,PIPER,1,Tomahawk,PA38,L,L,P,1,,,,,,,,,,,,,PA-38 Tomahawk
 PIPER,PIPER,0,Aztec,PA27,L,L,P,2,,,,,,,,,,,,
@@ -378,10 +378,10 @@ PIEL,PIEL,0,CP-90 Pinocchio,CP90,L,L,P,1,,,,,,,,,,,,
 PIEL,PIEL,1,Pinocchio,CP90,L,L,P,1,,,,,,,,,,,,,CP-90 Pinocchio
 PIEL,PIEL,0,CP-1320 Saphir,SAPH,L,L,P,1,,,,,,,,,,,,
 PIEL,PIEL,1,Saphir,SAPH,L,L,P,1,,,,,,,,,,,,,CP-1320 Saphir
-PIEL,PIEL,0,CP-80 Z�phir,CP80,L,L,P,1,,,,,,,,,,,,
-PIEL,PIEL,1,CP-802 Z�phir,CP80,L,L,P,1,,,,,,,,,,,,,CP-80 Z�phir
-PIEL,PIEL,1,CP-801 Z�phir,CP80,L,L,P,1,,,,,,,,,,,,,CP-80 Z�phir
-PIEL,PIEL,1,Z�phir,CP80,L,L,P,1,,,,,,,,,,,,,CP-80 Z�phir
+PIEL,PIEL,0,CP-80 Zéphir,CP80,L,L,P,1,,,,,,,,,,,,
+PIEL,PIEL,1,CP-802 Zéphir,CP80,L,L,P,1,,,,,,,,,,,,,CP-80 Zéphir
+PIEL,PIEL,1,CP-801 Zéphir,CP80,L,L,P,1,,,,,,,,,,,,,CP-80 Zéphir
+PIEL,PIEL,1,Zéphir,CP80,L,L,P,1,,,,,,,,,,,,,CP-80 Zéphir
 PIEL,PIEL,0,CP-30 Emeraude,CP30,L,L,P,1,,,,,,,,,,,,
 PIEL,PIEL,1,CP-311 Emeraude,CP30,L,L,P,1,,,,,,,,,,,,,CP-30 Emeraude
 PIEL,PIEL,1,CP-302 Emeraude,CP30,L,L,P,1,,,,,,,,,,,,,CP-30 Emeraude
@@ -405,12 +405,12 @@ PIEL,PIEL,1,CP-607 Super Diamant,CP60,L,L,P,1,,,,,,,,,,,,,CP-60 Diamant
 PIEL,PIEL,1,CP-601 Diamant,CP60,L,L,P,1,,,,,,,,,,,,,CP-60 Diamant
 PIEL,PIEL,1,CP-604 Super Diamant,CP60,L,L,P,1,,,,,,,,,,,,,CP-60 Diamant
 PIEL,PIEL,1,CP-615 Super Diamant,CP60,L,L,P,1,,,,,,,,,,,,,CP-60 Diamant
-PIEL,PIEL,0,B�ryl,CP75,L,L,P,1,,,,,,,,,,,,
-PIEL,PIEL,1,CP-750 B�ryl,CP75,L,L,P,1,,,,,,,,,,,,,B�ryl
-PIEL,PIEL,1,CP-760 B�ryl,CP75,L,L,P,1,,,,,,,,,,,,,B�ryl
-PIEL,PIEL,1,CP-70 B�ryl,CP75,L,L,P,1,,,,,,,,,,,,,B�ryl
-PIEL,PIEL,1,CP-701 B�ryl,CP75,L,L,P,1,,,,,,,,,,,,,B�ryl
-PIEL,PIEL,1,CP-751 B�ryl,CP75,L,L,P,1,,,,,,,,,,,,,B�ryl
+PIEL,PIEL,0,Béryl,CP75,L,L,P,1,,,,,,,,,,,,
+PIEL,PIEL,1,CP-750 Béryl,CP75,L,L,P,1,,,,,,,,,,,,,Béryl
+PIEL,PIEL,1,CP-760 Béryl,CP75,L,L,P,1,,,,,,,,,,,,,Béryl
+PIEL,PIEL,1,CP-70 Béryl,CP75,L,L,P,1,,,,,,,,,,,,,Béryl
+PIEL,PIEL,1,CP-701 Béryl,CP75,L,L,P,1,,,,,,,,,,,,,Béryl
+PIEL,PIEL,1,CP-751 Béryl,CP75,L,L,P,1,,,,,,,,,,,,,Béryl
 PIEL,PIEL,0,CP-1310 Super Emeraude,CP13,L,L,P,1,,,,,,,,,,,,
 PIEL,PIEL,1,CP-1330 Super Emeraude,CP13,L,L,P,1,,,,,,,,,,,,,CP-1310 Super Emeraude
 PIEL,PIEL,1,CP-1315 Super Emeraude,CP13,L,L,P,1,,,,,,,,,,,,,CP-1310 Super Emeraude
@@ -577,17 +577,17 @@ PZL-OKECIE,PZL-OKECIE,1,PZL-104 Wilga 35,PZ04,L,L,P,1,,,,,,,,,,,,,Wilga 35
 PZL-OKECIE,PZL-OKECIE,1,Wilga 80,PZ04,L,L,P,1,,,,,,,,,,,,,Wilga 35
 PZL-OKECIE,PZL-OKECIE,0,Kos,PZ02,L,L,P,1,,,,,,,,,,,,
 PZL-OKECIE,PZL-OKECIE,1,PZL-102 Kos,PZ02,L,L,P,1,,,,,,,,,,,,,Kos
-PZL-OKECIE,PZL-OKECIE,0,PZL-126 Mr�wka,PZ26,L,L,P,1,,,,,,,,,,,,
-PZL-OKECIE,PZL-OKECIE,1,Mr�wka,PZ26,L,L,P,1,,,,,,,,,,,,,PZL-126 Mr�wka
+PZL-OKECIE,PZL-OKECIE,0,PZL-126 Mrówka,PZ26,L,L,P,1,,,,,,,,,,,,
+PZL-OKECIE,PZL-OKECIE,1,Mrówka,PZ26,L,L,P,1,,,,,,,,,,,,,PZL-126 Mrówka
 PZL-OKECIE,PZL-OKECIE,0,PZL-130 Orlik,PZ3T,L,L,T,1,,,,,,,,,,,,
 PZL-OKECIE,PZL-OKECIE,1,Orlik,PZ3T,L,L,T,1,,,,,,,,,,,,,PZL-130 Orlik
 PZL-OKECIE,PZL-OKECIE,0,CSS-13,PO2,L,L,P,1,,,,,,,,,,,,
 PZL-OKECIE,PZL-OKECIE,0,PZL-104M Wilga 2000,PZ4M,L,L,P,1,,,,,,,,,,,,
 PZL-OKECIE,PZL-OKECIE,1,Wilga 2000,PZ4M,L,L,P,1,,,,,,,,,,,,,PZL-104M Wilga 2000
 POTEZ AIR-FOUGA,POTEZ AIR-FOUGA,0,CM-170R Magister,FOUG,L,L,J,2,,,,,,,,,,,,
-POTEZ AIR-FOUGA,POTEZ AIR-FOUGA,1,Z�phyr,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
+POTEZ AIR-FOUGA,POTEZ AIR-FOUGA,1,Zéphyr,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
 POTEZ AIR-FOUGA,POTEZ AIR-FOUGA,1,Magister,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
-POTEZ AIR-FOUGA,POTEZ AIR-FOUGA,1,CM-175 Z�phyr,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
+POTEZ AIR-FOUGA,POTEZ AIR-FOUGA,1,CM-175 Zéphyr,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
 POLITECHNIKA WARSZAWSKA,POLITECHNIKA WARSZAWSKA,0,PW-4,PW4,L,L,P,1,,,,,,,,,,,,
 PAWNEE,PAWNEE,0,Chief,CHIF,H,L,P,1,,,,,,,,,,,,
 PANAVIA,PANAVIA,0,Tornado,TOR,L,M,J,2,,,,,,,,,,,,
@@ -640,9 +640,9 @@ PZL-SWIDNIK,PZL-SWIDNIK,1,W-3 Erka,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
 PZL-SWIDNIK,PZL-SWIDNIK,1,S-1 Procjon,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
 PZL-SWIDNIK,PZL-SWIDNIK,1,Erka,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
 PZL-SWIDNIK,PZL-SWIDNIK,1,Gipsowka,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
-PZL-SWIDNIK,PZL-SWIDNIK,1,Sok�l,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
+PZL-SWIDNIK,PZL-SWIDNIK,1,Sokół,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
 PZL-SWIDNIK,PZL-SWIDNIK,1,W-3 Anakonda,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
-PZL-SWIDNIK,PZL-SWIDNIK,1,W-3 Sok�l,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
+PZL-SWIDNIK,PZL-SWIDNIK,1,W-3 Sokół,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
 PZL-SWIDNIK,PZL-SWIDNIK,1,W-3 Huzar,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
 PZL-SWIDNIK,PZL-SWIDNIK,1,SRR-10 Procjon,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
 PZL-SWIDNIK,PZL-SWIDNIK,1,Gluszec,W3,H,L,T,2,,,,,,,,,,,,,Anakonda
@@ -729,8 +729,8 @@ POTEZ,POTEZ,0,60 Sauterelle,PO60,L,L,P,1,,,,,,,,,,,,
 POTEZ,POTEZ,1,600 Sauterelle,PO60,L,L,P,1,,,,,,,,,,,,,60 Sauterelle
 POTEZ,POTEZ,1,Sauterelle,PO60,L,L,P,1,,,,,,,,,,,,,60 Sauterelle
 POTEZ,POTEZ,0,CM-170R Magister,FOUG,L,L,J,2,,,,,,,,,,,,
-POTEZ,POTEZ,1,CM-175 Z�phyr,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
-POTEZ,POTEZ,1,Z�phyr,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
+POTEZ,POTEZ,1,CM-175 Zéphyr,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
+POTEZ,POTEZ,1,Zéphyr,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
 POTEZ,POTEZ,1,Magister,FOUG,L,L,J,2,,,,,,,,,,,,,CM-170R Magister
 PARAVAR PARS,PARAVAR PARS,0,Saba,SABA,L,L,P,1,,,,,,,,,,,,
 PACI,PACI,0,Skyfox,FOX,L,L,P,1,,,,,,,,,,,,
@@ -1009,12 +1009,12 @@ GARDAN,GARDAN,0,GY-80 Horizon,GY80,L,L,P,1,,,,,,,,,,,,
 GARDAN,GARDAN,1,Horizon,GY80,L,L,P,1,,,,,,,,,,,,,GY-80 Horizon
 G1 AVIATION,G1 AVIATION,0,G-1,G1,L,L,P,1,,,,,,,,,,,,
 G1 AVIATION,G1 AVIATION,1,G-1 Grive,G1,L,L,P,1,,,,,,,,,,,,,G-1
-G1 AVIATION,G1 AVIATION,1,G-1 Go�land,G1,L,L,P,1,,,,,,,,,,,,,G-1
+G1 AVIATION,G1 AVIATION,1,G-1 Goéland,G1,L,L,P,1,,,,,,,,,,,,,G-1
 G1 AVIATION,G1 AVIATION,1,Spyl,G1,L,L,P,1,,,,,,,,,,,,,G-1
-G1 AVIATION,G1 AVIATION,1,G�linotte,G1,L,L,P,1,,,,,,,,,,,,,G-1
-G1 AVIATION,G1 AVIATION,1,G-1 G�linotte,G1,L,L,P,1,,,,,,,,,,,,,G-1
+G1 AVIATION,G1 AVIATION,1,Gélinotte,G1,L,L,P,1,,,,,,,,,,,,,G-1
+G1 AVIATION,G1 AVIATION,1,G-1 Gélinotte,G1,L,L,P,1,,,,,,,,,,,,,G-1
 G1 AVIATION,G1 AVIATION,1,G-1 Spyl,G1,L,L,P,1,,,,,,,,,,,,,G-1
-G1 AVIATION,G1 AVIATION,1,Go�land,G1,L,L,P,1,,,,,,,,,,,,,G-1
+G1 AVIATION,G1 AVIATION,1,Goéland,G1,L,L,P,1,,,,,,,,,,,,,G-1
 G1 AVIATION,G1 AVIATION,1,Grive,G1,L,L,P,1,,,,,,,,,,,,,G-1
 GUIMBAL,GUIMBAL,0,Cabri,G2CA,H,L,P,1,,,,,,,,,,,,
 GUIMBAL,GUIMBAL,1,G-2 Cabri,G2CA,H,L,P,1,,,,,,,,,,,,,Cabri
@@ -1202,8 +1202,8 @@ GULFSTREAM AEROSPACE,GULFSTREAM AEROSPACE,1,Gulfstream SRA-1,GLF3,L,M,J,2,,,,,,,
 GULFSTREAM AEROSPACE,GULFSTREAM AEROSPACE,1,C-20C Gulfstream 3,GLF3,L,M,J,2,,,,,,,,,,,,,C-20A Gulfstream 3
 GULFSTREAM AEROSPACE,GULFSTREAM AEROSPACE,0,Gulfstream G250,G250,L,M,J,2,,,,,,,,,,,,
 GULFSTREAM AEROSPACE,GULFSTREAM AEROSPACE,0,Gulfstream G100,ASTR,L,M,J,2,,,,,,,,,,,,
-GANZAVIA,GANZAVIA,0,Din�,DINO,L,L,P,1,,,,,,,,,,,,
-GANZAVIA,GANZAVIA,1,GAK-22 Din�,DINO,L,L,P,1,,,,,,,,,,,,,Din�
+GANZAVIA,GANZAVIA,0,Diné,DINO,L,L,P,1,,,,,,,,,,,,
+GANZAVIA,GANZAVIA,1,GAK-22 Diné,DINO,L,L,P,1,,,,,,,,,,,,,Diné
 GAF,GAF,0,ATF-18 Hornet,F18H,L,M,J,2,,,,,,,,,,,,
 GAF,GAF,1,AF-18 Hornet,F18H,L,M,J,2,,,,,,,,,,,,,ATF-18 Hornet
 GAF,GAF,1,Hornet,F18H,L,M,J,2,,,,,,,,,,,,,ATF-18 Hornet
@@ -1732,13 +1732,13 @@ LET,LET,1,L-420 Turbolet,L410,L,L,T,2,,,,,,,,,,,,,L-410 Turbolet
 LET,LET,1,Turbolet,L410,L,L,T,2,,,,,,,,,,,,,L-410 Turbolet
 LET,LET,0,L-200 Morava,L200,L,L,P,2,,,,,,,,,,,,
 LET,LET,1,Morava,L200,L,L,P,2,,,,,,,,,,,,,L-200 Morava
-LET,LET,0,Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,
-LET,LET,1,Z-37A Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-LET,LET,1,Z-237 Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-LET,LET,1,Z-37 Sparka,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-LET,LET,1,Z-37C Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-LET,LET,1,Sparka,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-LET,LET,1,Z-37 Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
+LET,LET,0,Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,
+LET,LET,1,Z-37A Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+LET,LET,1,Z-237 Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+LET,LET,1,Z-37 Sparka,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+LET,LET,1,Z-37C Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+LET,LET,1,Sparka,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+LET,LET,1,Z-37 Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
 LET,LET,0,Aero 45,AE45,L,L,P,2,,,,,,,,,,,,
 LET,LET,1,Super Aero 145,AE45,L,L,P,2,,,,,,,,,,,,,Aero 45
 LET,LET,0,Blanik (single-engine conversions),L13M,L,L,P,1,,,,,,,,,,,,
@@ -1819,7 +1819,7 @@ BEAGLE,BEAGLE,0,A-109 Airedale,AIRD,L,L,P,1,,,,,,,,,,,,
 BEAGLE,BEAGLE,1,Airedale,AIRD,L,L,P,1,,,,,,,,,,,,,A-109 Airedale
 BEAGLE,BEAGLE,0,B-125 Bulldog,BDOG,L,L,P,1,,,,,,,,,,,,
 BEAGLE,BEAGLE,1,Bulldog,BDOG,L,L,P,1,,,,,,,,,,,,,B-125 Bulldog
-BILLIE,BILLIE,0,P�trel,PETR,A,L,P,1,,,,,,,,,,,,
+BILLIE,BILLIE,0,Pétrel,PETR,A,L,P,1,,,,,,,,,,,,
 BRANTLY-HYNES,BRANTLY-HYNES,0,B-2,BRB2,H,L,P,1,,,,,,,,,,,,
 BRITTEN-NORMAN,BRITTEN-NORMAN,0,BN-2T Defender 4000,BN2T,L,L,T,2,,,,,,,,,,,,
 BRITTEN-NORMAN,BRITTEN-NORMAN,1,Turbine Islander,BN2T,L,L,T,2,,,,,,,,,,,,,BN-2T Defender 4000
@@ -1838,12 +1838,12 @@ BRITTEN-NORMAN,BRITTEN-NORMAN,1,Defender,BN2P,L,L,P,2,,,,,,,,,,,,,BN-2 Islander
 BRITTEN-NORMAN,BRITTEN-NORMAN,1,Maritime Defender,BN2P,L,L,P,2,,,,,,,,,,,,,BN-2 Islander
 BRITTEN-NORMAN,BRITTEN-NORMAN,0,BN-2A Mk3 Trislander,TRIS,L,L,P,3,,,,,,,,,,,,
 BRITTEN-NORMAN,BRITTEN-NORMAN,1,Trislander,TRIS,L,L,P,3,,,,,,,,,,,,,BN-2A Mk3 Trislander
-BUCKER,BUCKER,0,B�-133 Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,
-BUCKER,BUCKER,1,Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,,B�-133 Jungmeister
+BUCKER,BUCKER,0,Bü-133 Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,
+BUCKER,BUCKER,1,Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,,Bü-133 Jungmeister
 BUCKER,BUCKER,0,Bestmann,BU81,L,L,P,1,,,,,,,,,,,,
-BUCKER,BUCKER,1,B�-181 Bestmann,BU81,L,L,P,1,,,,,,,,,,,,,Bestmann
-BUCKER,BUCKER,0,B�-131 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,
-BUCKER,BUCKER,1,Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,B�-131 Jungmann
+BUCKER,BUCKER,1,Bü-181 Bestmann,BU81,L,L,P,1,,,,,,,,,,,,,Bestmann
+BUCKER,BUCKER,0,Bü-131 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,
+BUCKER,BUCKER,1,Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Bü-131 Jungmann
 BD-MICRO,BD-MICRO,0,BD-5B Micro,BD5,L,L,P,1,,,,,,,,,,,,
 BD-MICRO,BD-MICRO,1,Micro (BD-5B),BD5,L,L,P,1,,,,,,,,,,,,,BD-5B Micro
 BD-MICRO,BD-MICRO,0,BD-5J Micro,BD5J,L,L,J,1,,,,,,,,,,,,
@@ -1906,8 +1906,8 @@ BACKCOUNTRY,BACKCOUNTRY,0,PA-18 Super Cub,PA18,L,L,P,1,,,,,,,,,,,,
 BACKCOUNTRY,BACKCOUNTRY,1,Super Cub,PA18,L,L,P,1,,,,,,,,,,,,,PA-18 Super Cub
 BACKCOUNTRY,BACKCOUNTRY,0,PA-12 Super Cruiser,PA12,L,L,P,1,,,,,,,,,,,,
 BACKCOUNTRY,BACKCOUNTRY,1,Super Cruiser,PA12,L,L,P,1,,,,,,,,,,,,,PA-12 Super Cruiser
-BREGUET,BREGUET,0,1050 Aliz�,ALIZ,L,M,T,1,,,,,,,,,,,,
-BREGUET,BREGUET,1,Aliz�,ALIZ,L,M,T,1,,,,,,,,,,,,,1050 Aliz�
+BREGUET,BREGUET,0,1050 Alizé,ALIZ,L,M,T,1,,,,,,,,,,,,
+BREGUET,BREGUET,1,Alizé,ALIZ,L,M,T,1,,,,,,,,,,,,,1050 Alizé
 BREGUET,BREGUET,0,1150 Atlantic,ATLA,L,M,T,2,,,,,,,,,,,,
 BREGUET,BREGUET,1,Atlantic,ATLA,L,M,T,2,,,,,,,,,,,,,1150 Atlantic
 BREGUET,BREGUET,0,14 Replica,BR14,L,L,P,1,,,,,,,,,,,,
@@ -2018,11 +2018,11 @@ BACAU,BACAU,0,Yak-52,YK52,L,L,P,1,,,,,,,,,,,,
 BOEVE,BOEVE,0,P-51 Mustang,MJ7,L,L,P,1,,,,,,,,,,,,
 BOT AIRCRAFT,BOT AIRCRAFT,0,SC-07 Speed Cruiser,BISC,L,L,P,1,,,,,,,,,,,,
 BOT AIRCRAFT,BOT AIRCRAFT,1,Speed Cruiser,BISC,L,L,P,1,,,,,,,,,,,,,SC-07 Speed Cruiser
-BUL,BUL,0,Z�l�,ZULU,L,L,P,1,,,,,,,,,,,,
-BUCKER PRADO,BUCKER PRADO,0,B�-133 Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,
-BUCKER PRADO,BUCKER PRADO,1,Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,,B�-133 Jungmeister
-BUCKER PRADO,BUCKER PRADO,0,B�-131 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,
-BUCKER PRADO,BUCKER PRADO,1,Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,B�-131 Jungmann
+BUL,BUL,0,Zélé,ZULU,L,L,P,1,,,,,,,,,,,,
+BUCKER PRADO,BUCKER PRADO,0,Bü-133 Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,
+BUCKER PRADO,BUCKER PRADO,1,Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,,Bü-133 Jungmeister
+BUCKER PRADO,BUCKER PRADO,0,Bü-131 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,
+BUCKER PRADO,BUCKER PRADO,1,Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Bü-131 Jungmann
 BENGIS,BENGIS,0,Flamingo 3,PA34,L,L,P,2,,,,,,,,,,,,
 BENGIS,BENGIS,1,TM-20 Flamingo 3,PA34,L,L,P,2,,,,,,,,,,,,,Flamingo 3
 BROKAW,BROKAW,0,BJ-520 Bullet,BULT,L,L,P,1,,,,,,,,,,,,
@@ -2230,8 +2230,8 @@ BELL,BELL,1,XV-15,XV15,T,L,T,2,,,,,,,,,,,,,301
 BARR,BARR,0,BarrSix,BAR6,L,L,P,1,,,,,,,,,,,,
 BUHL,BUHL,0,CA-3 Sport Airsedan,BCA3,L,L,P,1,,,,,,,,,,,,
 BUHL,BUHL,1,Sport Airsedan,BCA3,L,L,P,1,,,,,,,,,,,,,CA-3 Sport Airsedan
-BITZ,BITZ,0,B�-133 Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,
-BITZ,BITZ,1,Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,,B�-133 Jungmeister
+BITZ,BITZ,0,Bü-133 Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,
+BITZ,BITZ,1,Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,,Bü-133 Jungmeister
 BEL-AIRE,BEL-AIRE,0,2000,TVLB,L,L,P,1,,,,,,,,,,,,
 BUSHBY,BUSHBY,0,Midget Mustang,MIMU,L,L,P,1,,,,,,,,,,,,
 BUSHBY,BUSHBY,1,MM-1 Midget Mustang,MIMU,L,L,P,1,,,,,,,,,,,,,Midget Mustang
@@ -2677,8 +2677,8 @@ DOWNER,DOWNER,1,Bellanca 260A,B14C,L,L,P,1,,,,,,,,,,,,,14 Bellanca 260A
 DOWNER,DOWNER,0,14 Cruisemaster,B14A,L,L,P,1,,,,,,,,,,,,
 DOWNER,DOWNER,1,Cruisemaster,B14A,L,L,P,1,,,,,,,,,,,,,14 Cruisemaster
 DELISLE,DELISLE,0,Cadi,CAD2,L,L,P,1,,,,,,,,,,,,
-DORNIER,DORNIER,0,DoB�-133 Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,
-DORNIER,DORNIER,1,Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,,DoB�-133 Jungmeister
+DORNIER,DORNIER,0,DoBü-133 Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,
+DORNIER,DORNIER,1,Jungmeister,BU33,L,L,P,1,,,,,,,,,,,,,DoBü-133 Jungmeister
 DORNIER,DORNIER,0,228,D228,L,L,T,2,,,,,,,,,,,,
 DORNIER,DORNIER,0,Do-27,DO27,L,L,P,1,,,,,,,,,,,,
 DORNIER,DORNIER,1,Fpl53,DO27,L,L,P,1,,,,,,,,,,,,,Do-27
@@ -2700,10 +2700,10 @@ DORNIER,DORNIER,1,Do-28B,DO28,L,L,P,2,,,,,,,,,,,,,Agur
 DORNIER,DORNIER,0,UH-1,UH1,H,L,T,1,,,,,,,,,,,,
 DORNIER,DORNIER,0,Lerche,BU31,L,L,P,1,,,,,,,,,,,,
 DORNIER,DORNIER,1,Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
-DORNIER,DORNIER,1,DoB�-131 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
-DORNIER,DORNIER,1,DoB�-131 Lerche,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
-DORNIER,DORNIER,1,DoB�APM-131 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
-DORNIER,DORNIER,1,DoB�-R170 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
+DORNIER,DORNIER,1,DoBü-131 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
+DORNIER,DORNIER,1,DoBü-131 Lerche,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
+DORNIER,DORNIER,1,DoBüAPM-131 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
+DORNIER,DORNIER,1,DoBü-R170 Jungmann,BU31,L,L,P,1,,,,,,,,,,,,,Lerche
 DF HELICOPTERS,DF HELICOPTERS,0,Dragon,DRAG,H,L,P,1,,,,,,,,,,,,
 DIAMOND,DIAMOND,0,DA-20 Eclipse,DV20,L,L,P,1,,,,,,,,,,,,
 DIAMOND,DIAMOND,1,DA-20 Falcon,DV20,L,L,P,1,,,,,,,,,,,,,DA-20 Eclipse
@@ -3012,13 +3012,13 @@ DIJKMAN-DULKES,DIJKMAN-DULKES,0,Dijkhastar 3,DIJ3,L,L,P,1,,,,,,,,,,,,
 DIJKMAN-DULKES,DIJKMAN-DULKES,0,Dijkhastar 4,DIJ4,A,L,P,1,,,,,,,,,,,,
 DESJARDINS,DESJARDINS,0,D-01 Ibis,D11,L,L,P,1,,,,,,,,,,,,
 DESJARDINS,DESJARDINS,1,Ibis,D11,L,L,P,1,,,,,,,,,,,,,D-01 Ibis
-DASSAULT,DASSAULT,0,Myst�re 20,FA20,L,M,J,2,,,,,,,,,,,,
-DASSAULT,DASSAULT,1,HU-25 Guardian,FA20,L,M,J,2,,,,,,,,,,,,,Myst�re 20
-DASSAULT,DASSAULT,1,Gardian,FA20,L,M,J,2,,,,,,,,,,,,,Myst�re 20
-DASSAULT,DASSAULT,1,Falcon 20,FA20,L,M,J,2,,,,,,,,,,,,,Myst�re 20
-DASSAULT,DASSAULT,1,Myst�re 200,FA20,L,M,J,2,,,,,,,,,,,,,Myst�re 20
-DASSAULT,DASSAULT,1,Guardian,FA20,L,M,J,2,,,,,,,,,,,,,Myst�re 20
-DASSAULT,DASSAULT,1,Falcon 200,FA20,L,M,J,2,,,,,,,,,,,,,Myst�re 20
+DASSAULT,DASSAULT,0,Mystère 20,FA20,L,M,J,2,,,,,,,,,,,,
+DASSAULT,DASSAULT,1,HU-25 Guardian,FA20,L,M,J,2,,,,,,,,,,,,,Mystère 20
+DASSAULT,DASSAULT,1,Gardian,FA20,L,M,J,2,,,,,,,,,,,,,Mystère 20
+DASSAULT,DASSAULT,1,Falcon 20,FA20,L,M,J,2,,,,,,,,,,,,,Mystère 20
+DASSAULT,DASSAULT,1,Mystère 200,FA20,L,M,J,2,,,,,,,,,,,,,Mystère 20
+DASSAULT,DASSAULT,1,Guardian,FA20,L,M,J,2,,,,,,,,,,,,,Mystère 20
+DASSAULT,DASSAULT,1,Falcon 200,FA20,L,M,J,2,,,,,,,,,,,,,Mystère 20
 DASSAULT,DASSAULT,0,Rafale,RFAL,L,M,J,2,,,,,,,,,,,,
 DASSAULT,DASSAULT,0,Mirage F1,MRF1,L,M,J,1,,,,,,,,,,,,
 DASSAULT,DASSAULT,0,Flamant,FLAM,L,L,P,2,,,,,,,,,,,,
@@ -3027,11 +3027,11 @@ DASSAULT,DASSAULT,1,MD-312 Flamant,FLAM,L,L,P,2,,,,,,,,,,,,,Flamant
 DASSAULT,DASSAULT,0,Falcon 7X,FA7X,L,M,J,3,,,,,,,,,,,,
 DASSAULT,DASSAULT,0,Super Etendard,ETAR,L,M,J,1,,,,,,,,,,,,
 DASSAULT,DASSAULT,1,Etendard 4,ETAR,L,M,J,1,,,,,,,,,,,,,Super Etendard
-DASSAULT,DASSAULT,0,Myst�re 900,F900,L,M,J,3,,,,,,,,,,,,
-DASSAULT,DASSAULT,1,Falcon 900,F900,L,M,J,3,,,,,,,,,,,,,Myst�re 900
-DASSAULT,DASSAULT,0,Super Myst�re B2,SMB2,L,M,J,1,,,,,,,,,,,,
-DASSAULT,DASSAULT,0,Myst�re 50,FA50,L,M,J,3,,,,,,,,,,,,
-DASSAULT,DASSAULT,1,Falcon 50,FA50,L,M,J,3,,,,,,,,,,,,,Myst�re 50
+DASSAULT,DASSAULT,0,Mystère 900,F900,L,M,J,3,,,,,,,,,,,,
+DASSAULT,DASSAULT,1,Falcon 900,F900,L,M,J,3,,,,,,,,,,,,,Mystère 900
+DASSAULT,DASSAULT,0,Super Mystère B2,SMB2,L,M,J,1,,,,,,,,,,,,
+DASSAULT,DASSAULT,0,Mystère 50,FA50,L,M,J,3,,,,,,,,,,,,
+DASSAULT,DASSAULT,1,Falcon 50,FA50,L,M,J,3,,,,,,,,,,,,,Mystère 50
 DASSAULT,DASSAULT,0,1150 Atlantic,ATLA,L,M,T,2,,,,,,,,,,,,
 DASSAULT,DASSAULT,1,Atlantique 2,ATLA,L,M,T,2,,,,,,,,,,,,,1150 Atlantic
 DASSAULT,DASSAULT,1,Atlantic,ATLA,L,M,T,2,,,,,,,,,,,,,1150 Atlantic
@@ -3042,12 +3042,12 @@ DASSAULT,DASSAULT,1,Mirage 3,MIRA,L,M,J,1,,,,,,,,,,,,,Mirage 5
 DASSAULT,DASSAULT,1,F-103 Mirage 3,MIRA,L,M,J,1,,,,,,,,,,,,,Mirage 5
 DASSAULT,DASSAULT,1,Mirage 50,MIRA,L,M,J,1,,,,,,,,,,,,,Mirage 5
 DASSAULT,DASSAULT,0,Falcon 2000,F2TH,L,M,J,2,,,,,,,,,,,,
-DASSAULT,DASSAULT,0,Myst�re 4A,MYS4,L,M,J,1,,,,,,,,,,,,
-DASSAULT,DASSAULT,1,MD-454A Myst�re 4A,MYS4,L,M,J,1,,,,,,,,,,,,,Myst�re 4A
-DASSAULT,DASSAULT,0,Myst�re 10,FA10,L,M,J,2,,,,,,,,,,,,
-DASSAULT,DASSAULT,1,Myst�re 100,FA10,L,M,J,2,,,,,,,,,,,,,Myst�re 10
-DASSAULT,DASSAULT,1,Falcon 100,FA10,L,M,J,2,,,,,,,,,,,,,Myst�re 10
-DASSAULT,DASSAULT,1,Falcon 10,FA10,L,M,J,2,,,,,,,,,,,,,Myst�re 10
+DASSAULT,DASSAULT,0,Mystère 4A,MYS4,L,M,J,1,,,,,,,,,,,,
+DASSAULT,DASSAULT,1,MD-454A Mystère 4A,MYS4,L,M,J,1,,,,,,,,,,,,,Mystère 4A
+DASSAULT,DASSAULT,0,Mystère 10,FA10,L,M,J,2,,,,,,,,,,,,
+DASSAULT,DASSAULT,1,Mystère 100,FA10,L,M,J,2,,,,,,,,,,,,,Mystère 10
+DASSAULT,DASSAULT,1,Falcon 100,FA10,L,M,J,2,,,,,,,,,,,,,Mystère 10
+DASSAULT,DASSAULT,1,Falcon 10,FA10,L,M,J,2,,,,,,,,,,,,,Mystère 10
 DASSAULT,DASSAULT,0,Mirage 2000,MIR2,L,M,J,1,,,,,,,,,,,,
 DASSAULT,DASSAULT,1,Vajra,MIR2,L,M,J,1,,,,,,,,,,,,,Mirage 2000
 DG FLUGZEUGBAU,DG FLUGZEUGBAU,0,DG-1000T,DG1T,L,L,P,1,,,,,,,,,,,,
@@ -3304,8 +3304,8 @@ ACRO SPORT,ACRO SPORT,0,Acro-Sport 1,ACRO,L,L,P,1,,,,,,,,,,,,
 ACRO SPORT,ACRO SPORT,1,Super Acro-Sport,ACRO,L,L,P,1,,,,,,,,,,,,,Acro-Sport 1
 ACRO SPORT,ACRO SPORT,0,Acro-Sport 2,ACR2,L,L,P,1,,,,,,,,,,,,
 ACRO SPORT,ACRO SPORT,0,Super Ace,SACE,L,L,P,1,,,,,,,,,,,,
-AGROLOT,AGROLOT,0,Mr�wka,PZ26,L,L,P,1,,,,,,,,,,,,
-AGROLOT,AGROLOT,1,PZL-126 Mr�wka,PZ26,L,L,P,1,,,,,,,,,,,,,Mr�wka
+AGROLOT,AGROLOT,0,Mrówka,PZ26,L,L,P,1,,,,,,,,,,,,
+AGROLOT,AGROLOT,1,PZL-126 Mrówka,PZ26,L,L,P,1,,,,,,,,,,,,,Mrówka
 AERONIX,AERONIX,0,Airelle,AIRL,L,L,P,2,,,,,,,,,,,,
 ARADO,ARADO,0,Ar-79,AR79,L,L,P,1,,,,,,,,,,,,
 AIRCRAFT TECHNOLOGIES,AIRCRAFT TECHNOLOGIES,0,Acro 1,ATAC,L,L,P,1,,,,,,,,,,,,
@@ -3669,10 +3669,10 @@ AEROSPATIALE,AEROSPATIALE,1,"Dauphin 2 (AS-365, SA-365F/N)",AS65,H,L,T,2,,,,,,,,
 AEROSPATIALE,AEROSPATIALE,0,Gazelle,GAZL,H,L,T,1,,,,,,,,,,,,
 AEROSPATIALE,AEROSPATIALE,1,SA-341 Gazelle,GAZL,H,L,T,1,,,,,,,,,,,,,Gazelle
 AEROSPATIALE,AEROSPATIALE,1,SA-342 Gazelle,GAZL,H,L,T,1,,,,,,,,,,,,,Gazelle
-AEROSPATIALE,AEROSPATIALE,0,Fr�gate,N262,L,M,T,2,,,,,,,,,,,,
-AEROSPATIALE,AEROSPATIALE,1,N-262,N262,L,M,T,2,,,,,,,,,,,,,Fr�gate
-AEROSPATIALE,AEROSPATIALE,1,N-262 Fr�gate,N262,L,M,T,2,,,,,,,,,,,,,Fr�gate
-AEROSPATIALE,AEROSPATIALE,1,Mohawk 298,N262,L,M,T,2,,,,,,,,,,,,,Fr�gate
+AEROSPATIALE,AEROSPATIALE,0,Frégate,N262,L,M,T,2,,,,,,,,,,,,
+AEROSPATIALE,AEROSPATIALE,1,N-262,N262,L,M,T,2,,,,,,,,,,,,,Frégate
+AEROSPATIALE,AEROSPATIALE,1,N-262 Frégate,N262,L,M,T,2,,,,,,,,,,,,,Frégate
+AEROSPATIALE,AEROSPATIALE,1,Mohawk 298,N262,L,M,T,2,,,,,,,,,,,,,Frégate
 AEROSPATIALE,AEROSPATIALE,0,AS-355 Ecureuil 2,AS55,H,L,T,2,,,,,,,,,,,,
 AEROSPATIALE,AEROSPATIALE,1,TwinStar,AS55,H,L,T,2,,,,,,,,,,,,,AS-355 Ecureuil 2
 AEROSPATIALE,AEROSPATIALE,1,AS-555 Fennec,AS55,H,L,T,2,,,,,,,,,,,,,AS-355 Ecureuil 2
@@ -3870,10 +3870,10 @@ AERITALIA,AERITALIA,0,AMX Ghibli,AMX,L,M,J,1,,,,,,,,,,,,
 AERITALIA,AERITALIA,1,Ghibli,AMX,L,M,J,1,,,,,,,,,,,,,AMX Ghibli
 AERITALIA,AERITALIA,0,Tornado,TOR,L,M,J,2,,,,,,,,,,,,
 AERITALIA,AERITALIA,0,G-222,G222,L,M,T,2,,,,,,,,,,,,
-AKAFLIEG MUNCHEN,AKAFLIEG MUNCHEN,0,M�-23 Saurier,MU23,L,L,P,1,,,,,,,,,,,,
-AKAFLIEG MUNCHEN,AKAFLIEG MUNCHEN,1,Saurier,MU23,L,L,P,1,,,,,,,,,,,,,M�-23 Saurier
-AKAFLIEG MUNCHEN,AKAFLIEG MUNCHEN,0,M�-30 Schlacro,SCRO,L,L,P,1,,,,,,,,,,,,
-AKAFLIEG MUNCHEN,AKAFLIEG MUNCHEN,1,Schlacro,SCRO,L,L,P,1,,,,,,,,,,,,,M�-30 Schlacro
+AKAFLIEG MUNCHEN,AKAFLIEG MUNCHEN,0,Mü-23 Saurier,MU23,L,L,P,1,,,,,,,,,,,,
+AKAFLIEG MUNCHEN,AKAFLIEG MUNCHEN,1,Saurier,MU23,L,L,P,1,,,,,,,,,,,,,Mü-23 Saurier
+AKAFLIEG MUNCHEN,AKAFLIEG MUNCHEN,0,Mü-30 Schlacro,SCRO,L,L,P,1,,,,,,,,,,,,
+AKAFLIEG MUNCHEN,AKAFLIEG MUNCHEN,1,Schlacro,SCRO,L,L,P,1,,,,,,,,,,,,,Mü-30 Schlacro
 AVIAMILANO,AVIAMILANO,0,F-14 Nibbio,NIBB,L,L,P,1,,,,,,,,,,,,
 AVIAMILANO,AVIAMILANO,1,Nibbio,NIBB,L,L,P,1,,,,,,,,,,,,,F-14 Nibbio
 AVIAMILANO,AVIAMILANO,0,F-8L Falco,F8L,L,L,P,1,,,,,,,,,,,,
@@ -3922,7 +3922,7 @@ AVIONES COLOMBIA,AVIONES COLOMBIA,1,AgTrainer,C188,L,L,P,1,,,,,,,,,,,,,188
 AVIONES COLOMBIA,AVIONES COLOMBIA,1,Pijao,C188,L,L,P,1,,,,,,,,,,,,,188
 AVIONES COLOMBIA,AVIONES COLOMBIA,1,AC-05 AgWagon,C188,L,L,P,1,,,,,,,,,,,,,188
 AVIONES COLOMBIA,AVIONES COLOMBIA,0,340,C340,L,L,P,2,,,,,,,,,,,,
-AERO SERVICES,AERO SERVICES,0,Gu�pe,GEPE,L,L,P,1,,,,,,,,,,,,
+AERO SERVICES,AERO SERVICES,0,Guêpe,GEPE,L,L,P,1,,,,,,,,,,,,
 AERO SERVICES,AERO SERVICES,0,Guepard,GUEP,L,L,P,1,,,,,,,,,,,,
 AERO SERVICES,AERO SERVICES,1,Super Guepard,GUEP,L,L,P,1,,,,,,,,,,,,,Guepard
 AERO SERVICES,AERO SERVICES,1,Guepy,GUEP,L,L,P,1,,,,,,,,,,,,,Guepard
@@ -4282,9 +4282,9 @@ AMD,AMD,1,Zodiac (CH-650),CH65,L,L,P,1,,,,,,,,,,,,,CH-650 Zodiac
 AMD,AMD,0,Patriot,MX1T,L,L,P,1,,,,,,,,,,,,
 AMD,AMD,1,MXP-150 Patriot,MX1T,L,L,P,1,,,,,,,,,,,,,Patriot
 AMD,AMD,0,Alarus,CH2T,L,L,P,1,,,,,,,,,,,,
-AMD,AMD,1,CH-2000 Z�nith,CH2T,L,L,P,1,,,,,,,,,,,,,Alarus
+AMD,AMD,1,CH-2000 Zénith,CH2T,L,L,P,1,,,,,,,,,,,,,Alarus
 AMD,AMD,1,CH-2000 Alarus,CH2T,L,L,P,1,,,,,,,,,,,,,Alarus
-AMD,AMD,1,Z�nith,CH2T,L,L,P,1,,,,,,,,,,,,,Alarus
+AMD,AMD,1,Zénith,CH2T,L,L,P,1,,,,,,,,,,,,,Alarus
 AVIATIKA,AVIATIKA,0,Acrobat,A900,L,L,P,1,,,,,,,,,,,,
 AVIATIKA,AVIATIKA,1,MAI-900 Acrobat,A900,L,L,P,1,,,,,,,,,,,,,Acrobat
 AVIATIKA,AVIATIKA,0,MAI-890,A890,L,L,P,1,,,,,,,,,,,,
@@ -4707,15 +4707,15 @@ IRIAF,IRIAF,0,JT-2-2 Tazarve,TZRV,L,L,J,1,,,,,,,,,,,,
 IRIAF,IRIAF,1,Tazarve,TZRV,L,L,J,1,,,,,,,,,,,,,JT-2-2 Tazarve
 INTERPLANE,INTERPLANE,0,Skyboy,SBOY,L,L,P,1,,,,,,,,,,,,
 ION,ION,0,Ion,ION,L,L,P,1,,,,,,,,,,,,
-INDAER CHILE,INDAER CHILE,0,Pill�n,PILL,L,L,P,1,,,,,,,,,,,,
-INDAER CHILE,INDAER CHILE,1,T-35 Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,Pill�n
+INDAER CHILE,INDAER CHILE,0,Pillán,PILL,L,L,P,1,,,,,,,,,,,,
+INDAER CHILE,INDAER CHILE,1,T-35 Pillán,PILL,L,L,P,1,,,,,,,,,,,,,Pillán
 INDAER CHILE,INDAER CHILE,0,Dakota,P28B,L,L,P,1,,,,,,,,,,,,
 INDAER CHILE,INDAER CHILE,1,PA-28-236 Dakota,P28B,L,L,P,1,,,,,,,,,,,,,Dakota
-INDAER CHILE,INDAER CHILE,0,A-36 Halc�n,C101,L,L,J,1,,,,,,,,,,,,
-INDAER CHILE,INDAER CHILE,1,T-36 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-INDAER CHILE,INDAER CHILE,1,C-101 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-INDAER CHILE,INDAER CHILE,1,Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-INDAER CHILE,INDAER CHILE,1,Halc�n,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
+INDAER CHILE,INDAER CHILE,0,A-36 Halcón,C101,L,L,J,1,,,,,,,,,,,,
+INDAER CHILE,INDAER CHILE,1,T-36 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+INDAER CHILE,INDAER CHILE,1,C-101 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+INDAER CHILE,INDAER CHILE,1,Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+INDAER CHILE,INDAER CHILE,1,Halcón,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
 INDUS,INDUS,0,Sky Skooter,T211,L,L,P,1,,,,,,,,,,,,
 INDUS,INDUS,1,T-211 Sport E,T211,L,L,P,1,,,,,,,,,,,,,Sky Skooter
 INDUS,INDUS,1,T-211 Thorpedo,T211,L,L,P,1,,,,,,,,,,,,,Sky Skooter
@@ -4874,7 +4874,7 @@ TAI,TAI,0,Anka,ANKA,L,L,P,1,,,,,,,,,,,,
 TAI,TAI,0,SF-260,F260,L,L,P,1,,,,,,,,,,,,
 TAI,TAI,0,F-16 Fighting Falcon,F16,L,M,J,1,,,,,,,,,,,,
 TAI,TAI,1,Fighting Falcon,F16,L,M,J,1,,,,,,,,,,,,,F-16 Fighting Falcon
-TAI,TAI,0,H�rkus,HURK,L,L,T,1,,,,,,,,,,,,
+TAI,TAI,0,Hürkus,HURK,L,L,T,1,,,,,,,,,,,,
 TAI,TAI,0,ZIU,ZIU,L,L,P,1,,,,,,,,,,,,
 TAI,TAI,0,CN-235,CN35,L,M,T,2,,,,,,,,,,,,
 TAI,TAI,1,Persuader,CN35,L,M,T,2,,,,,,,,,,,,,CN-235
@@ -5844,10 +5844,10 @@ CASA,CASA,1,Eurofighter 2000,EUFI,L,M,J,2,,,,,,,,,,,,,Typhoon
 CASA,CASA,0,Super Puma,AS32,H,M,T,2,,,,,,,,,,,,
 CASA,CASA,1,AS-332 Super Puma,AS32,H,M,T,2,,,,,,,,,,,,,Super Puma
 CASA,CASA,1,Cougar,AS32,H,M,T,2,,,,,,,,,,,,,Super Puma
-CASA,CASA,0,Pill�n,PILL,L,L,P,1,,,,,,,,,,,,
-CASA,CASA,1,Tamiz,PILL,L,L,P,1,,,,,,,,,,,,,Pill�n
-CASA,CASA,1,T-35 Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,Pill�n
-CASA,CASA,1,T-35 Tamiz,PILL,L,L,P,1,,,,,,,,,,,,,Pill�n
+CASA,CASA,0,Pillán,PILL,L,L,P,1,,,,,,,,,,,,
+CASA,CASA,1,Tamiz,PILL,L,L,P,1,,,,,,,,,,,,,Pillán
+CASA,CASA,1,T-35 Pillán,PILL,L,L,P,1,,,,,,,,,,,,,Pillán
+CASA,CASA,1,T-35 Tamiz,PILL,L,L,P,1,,,,,,,,,,,,,Pillán
 CASA,CASA,0,HR-15,B105,H,L,T,2,,,,,,,,,,,,
 CASA,CASA,1,BO-105,B105,H,L,T,2,,,,,,,,,,,,,HR-15
 CASA,CASA,0,Matador,HAR,L,M,J,1,,,,,,,,,,,,
@@ -5865,13 +5865,13 @@ CASA,CASA,0,A-9,F5,L,M,J,2,,,,,,,,,,,,
 CASA,CASA,1,SRF-5,F5,L,M,J,2,,,,,,,,,,,,,A-9
 CASA,CASA,1,SF-5,F5,L,M,J,2,,,,,,,,,,,,,A-9
 CASA,CASA,1,AR-9,F5,L,M,J,2,,,,,,,,,,,,,A-9
-CASA,CASA,0,A-36 Halc�n,C101,L,L,J,1,,,,,,,,,,,,
-CASA,CASA,1,Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-CASA,CASA,1,T-36 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-CASA,CASA,1,Mirlo,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-CASA,CASA,1,Halc�n,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-CASA,CASA,1,C-101 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-CASA,CASA,1,C-101 Mirlo,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
+CASA,CASA,0,A-36 Halcón,C101,L,L,J,1,,,,,,,,,,,,
+CASA,CASA,1,Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+CASA,CASA,1,T-36 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+CASA,CASA,1,Mirlo,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+CASA,CASA,1,Halcón,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+CASA,CASA,1,C-101 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+CASA,CASA,1,C-101 Mirlo,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
 CASA,CASA,0,2-111,H111,L,M,P,2,,,,,,,,,,,,
 CASA,CASA,0,1-131,BU31,L,L,P,1,,,,,,,,,,,,
 CASA,CASA,0,HC-144 Ocean Sentry,CN35,L,M,T,2,,,,,,,,,,,,
@@ -6681,7 +6681,7 @@ ROLAND,ROLAND,0,701 Stol,CH70,L,L,P,1,,,,,,,,,,,,
 ROLAND,ROLAND,1,Stol,CH70,L,L,P,1,,,,,,,,,,,,,701 Stol
 ROLAND,ROLAND,1,Zodiac,CH70,L,L,P,1,,,,,,,,,,,,,701 Stol
 ROLAND,ROLAND,1,S-Stol,CH70,L,L,P,1,,,,,,,,,,,,,701 Stol
-ROCK,ROCK,0,Kr�he,KRAH,L,L,P,1,,,,,,,,,,,,
+ROCK,ROCK,0,Krähe,KRAH,L,L,P,1,,,,,,,,,,,,
 RUSCHMEYER,RUSCHMEYER,0,R-90-230FG,R90F,L,L,P,1,,,,,,,,,,,,
 RUSCHMEYER,RUSCHMEYER,0,MF-85,R90R,L,L,P,1,,,,,,,,,,,,
 RUSCHMEYER,RUSCHMEYER,1,R-90-230RG,R90R,L,L,P,1,,,,,,,,,,,,,MF-85
@@ -6986,13 +6986,13 @@ MORAVAN,MORAVAN,1,Zlin Z-42,Z42,L,L,P,1,,,,,,,,,,,,,Firnas 142
 MORAVAN,MORAVAN,0,Safir 43,Z43,L,L,P,1,,,,,,,,,,,,
 MORAVAN,MORAVAN,1,Zlin Z-43,Z43,L,L,P,1,,,,,,,,,,,,,Safir 43
 MORAVAN,MORAVAN,1,Zlin Z-143,Z43,L,L,P,1,,,,,,,,,,,,,Safir 43
-MORAVAN,MORAVAN,0,Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,
-MORAVAN,MORAVAN,1,Z-37 Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-MORAVAN,MORAVAN,1,Sparka,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-MORAVAN,MORAVAN,1,Z-37C Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-MORAVAN,MORAVAN,1,Z-37 Sparka,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-MORAVAN,MORAVAN,1,Z-237 Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
-MORAVAN,MORAVAN,1,Z-37A Cmel�k,Z37P,L,L,P,1,,,,,,,,,,,,,Cmel�k
+MORAVAN,MORAVAN,0,Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,
+MORAVAN,MORAVAN,1,Z-37 Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+MORAVAN,MORAVAN,1,Sparka,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+MORAVAN,MORAVAN,1,Z-37C Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+MORAVAN,MORAVAN,1,Z-37 Sparka,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+MORAVAN,MORAVAN,1,Z-237 Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
+MORAVAN,MORAVAN,1,Z-37A Cmelák,Z37P,L,L,P,1,,,,,,,,,,,,,Cmelák
 MORAVAN,MORAVAN,0,Zlin Z-22 Junak,Z22,L,L,P,1,,,,,,,,,,,,
 MORAVAN,MORAVAN,0,Zlin Z-50,Z50,L,L,P,1,,,,,,,,,,,,
 MORAVAN,MORAVAN,0,Akrobat,Z26,L,L,P,1,,,,,,,,,,,,
@@ -7544,8 +7544,8 @@ FMA,FMA,1,Aerobat,C150,L,L,P,1,,,,,,,,,,,,,A-150
 FMA,FMA,0,IA-51 Tehuelche,IA51,L,L,P,1,,,,,,,,,,,,
 FMA,FMA,1,Tehuelche,IA51,L,L,P,1,,,,,,,,,,,,,IA-51 Tehuelche
 FMA,FMA,0,A-182,C182,L,L,P,1,,,,,,,,,,,,
-FMA,FMA,0,IA-58 Pucar�,IA58,L,L,T,2,,,,,,,,,,,,
-FMA,FMA,1,Pucar�,IA58,L,L,T,2,,,,,,,,,,,,,IA-58 Pucar�
+FMA,FMA,0,IA-58 Pucará,IA58,L,L,T,2,,,,,,,,,,,,
+FMA,FMA,1,Pucará,IA58,L,L,T,2,,,,,,,,,,,,,IA-58 Pucará
 FMA,FMA,0,20 El Boyero,EBOY,L,L,P,1,,,,,,,,,,,,
 FMA,FMA,1,El Boyero,EBOY,L,L,P,1,,,,,,,,,,,,,20 El Boyero
 FMA,FMA,0,Guarani 2,IA50,L,M,T,2,,,,,,,,,,,,
@@ -7794,8 +7794,8 @@ WEATHERLY,WEATHERLY,1,620,W201,L,L,P,1,,,,,,,,,,,,,201
 WEATHERLY,WEATHERLY,1,620B,W201,L,L,P,1,,,,,,,,,,,,,201
 WEATHERLY,WEATHERLY,0,620BTG,W62T,L,L,T,1,,,,,,,,,,,,
 WEATHERLY,WEATHERLY,1,620TP,W62T,L,L,T,1,,,,,,,,,,,,,620BTG
-WHITE,WHITE,0,Der J�ger D-9,WW1,L,L,P,1,,,,,,,,,,,,
-WHITE,WHITE,1,WW-1 Der J�ger D-9,WW1,L,L,P,1,,,,,,,,,,,,,Der J�ger D-9
+WHITE,WHITE,0,Der Jäger D-9,WW1,L,L,P,1,,,,,,,,,,,,
+WHITE,WHITE,1,WW-1 Der Jäger D-9,WW1,L,L,P,1,,,,,,,,,,,,,Der Jäger D-9
 WILDEN,WILDEN,0,VoWi-10,VW10,L,L,P,1,,,,,,,,,,,,
 WORLD AIRCRAFT,WORLD AIRCRAFT,0,WA-100 Spirit,MX1T,L,L,P,1,,,,,,,,,,,,
 WORLD AIRCRAFT,WORLD AIRCRAFT,1,Sentinel,MX1T,L,L,P,1,,,,,,,,,,,,,WA-100 Spirit
@@ -8203,24 +8203,24 @@ EXPRESS,EXPRESS,1,Express,EXPR,L,L,P,1,,,,,,,,,,,,,90
 EXPRESS,EXPRESS,1,Express 2000,EXPR,L,L,P,1,,,,,,,,,,,,,90
 ENAER,ENAER,0,ECH-02 Namcu,NMCU,L,L,P,1,,,,,,,,,,,,
 ENAER,ENAER,1,Namcu,NMCU,L,L,P,1,,,,,,,,,,,,,ECH-02 Namcu
-ENAER,ENAER,0,ECH-51 Pill�n,PILL,L,L,P,1,,,,,,,,,,,,
-ENAER,ENAER,1,T-35B Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pill�n
-ENAER,ENAER,1,T-35D Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pill�n
-ENAER,ENAER,1,Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pill�n
-ENAER,ENAER,1,T-35S Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pill�n
-ENAER,ENAER,1,T-35A Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pill�n
-ENAER,ENAER,1,T-35C Pill�n,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pill�n
-ENAER,ENAER,0,A-36 Halc�n,C101,L,L,J,1,,,,,,,,,,,,
-ENAER,ENAER,1,Halc�n,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-ENAER,ENAER,1,C-101 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-ENAER,ENAER,1,Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
-ENAER,ENAER,1,T-36 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halc�n
+ENAER,ENAER,0,ECH-51 Pillán,PILL,L,L,P,1,,,,,,,,,,,,
+ENAER,ENAER,1,T-35B Pillán,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pillán
+ENAER,ENAER,1,T-35D Pillán,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pillán
+ENAER,ENAER,1,Pillán,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pillán
+ENAER,ENAER,1,T-35S Pillán,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pillán
+ENAER,ENAER,1,T-35A Pillán,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pillán
+ENAER,ENAER,1,T-35C Pillán,PILL,L,L,P,1,,,,,,,,,,,,,ECH-51 Pillán
+ENAER,ENAER,0,A-36 Halcón,C101,L,L,J,1,,,,,,,,,,,,
+ENAER,ENAER,1,Halcón,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+ENAER,ENAER,1,C-101 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+ENAER,ENAER,1,Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
+ENAER,ENAER,1,T-36 Aviojet,C101,L,L,J,1,,,,,,,,,,,,,A-36 Halcón
 ENAER,ENAER,0,50 Pantera,MIRA,L,M,J,1,,,,,,,,,,,,
 ENAER,ENAER,1,Pantera,MIRA,L,M,J,1,,,,,,,,,,,,,50 Pantera
-ENAER,ENAER,0,Auc�n,TPIL,L,L,T,1,,,,,,,,,,,,
-ENAER,ENAER,1,T-35TX Auc�n,TPIL,L,L,T,1,,,,,,,,,,,,,Auc�n
-ENAER,ENAER,1,Turbo Pill�n,TPIL,L,L,T,1,,,,,,,,,,,,,Auc�n
-ENAER,ENAER,1,T-35DT Turbo Pill�n,TPIL,L,L,T,1,,,,,,,,,,,,,Auc�n
+ENAER,ENAER,0,Aucán,TPIL,L,L,T,1,,,,,,,,,,,,
+ENAER,ENAER,1,T-35TX Aucán,TPIL,L,L,T,1,,,,,,,,,,,,,Aucán
+ENAER,ENAER,1,Turbo Pillán,TPIL,L,L,T,1,,,,,,,,,,,,,Aucán
+ENAER,ENAER,1,T-35DT Turbo Pillán,TPIL,L,L,T,1,,,,,,,,,,,,,Aucán
 EIS,EIS,0,RF-9,RF9,L,L,P,1,,,,,,,,,,,,
 EMIVEST,EMIVEST,0,SJ-30,SJ30,L,L,J,2,,,,,,,,,,,,
 EICH,EICH,0,Gyroplane,JE2,G,L,P,1,,,,,,,,,,,,
@@ -8352,8 +8352,8 @@ NORD,NORD,0,3202,N320,L,L,P,1,,,,,,,,,,,,
 NORD,NORD,0,SV-4,SV4,L,L,P,1,,,,,,,,,,,,
 NORD,NORD,0,262,N262,L,M,T,2,,,,,,,,,,,,
 NORD,NORD,1,Mohawk 298,N262,L,M,T,2,,,,,,,,,,,,,262
-NORD,NORD,1,262 Fr�gate,N262,L,M,T,2,,,,,,,,,,,,,262
-NORD,NORD,1,Fr�gate,N262,L,M,T,2,,,,,,,,,,,,,262
+NORD,NORD,1,262 Frégate,N262,L,M,T,2,,,,,,,,,,,,,262
+NORD,NORD,1,Frégate,N262,L,M,T,2,,,,,,,,,,,,,262
 NORD,NORD,0,2501 Noratlas,NORA,L,M,P,2,,,,,,,,,,,,
 NORD,NORD,1,Noratlas,NORA,L,M,P,2,,,,,,,,,,,,,2501 Noratlas
 NORD,NORD,0,1200 Norecrin,N120,L,L,P,1,,,,,,,,,,,,
@@ -8787,8 +8787,8 @@ HUNTING,HUNTING,0,P-66 Pembroke,PEMB,L,L,P,2,,,,,,,,,,,,
 HUNTING,HUNTING,1,Pembroke,PEMB,L,L,P,2,,,,,,,,,,,,,P-66 Pembroke
 HUNTING,HUNTING,0,P-56 Provost,PPRO,L,L,P,1,,,,,,,,,,,,
 HUNTING,HUNTING,1,Provost,PPRO,L,L,P,1,,,,,,,,,,,,,P-56 Provost
-HEINTZ,HEINTZ,0,CH-200 Z�nith,CH20,L,L,P,1,,,,,,,,,,,,
-HEINTZ,HEINTZ,1,Z�nith,CH20,L,L,P,1,,,,,,,,,,,,,CH-200 Z�nith
+HEINTZ,HEINTZ,0,CH-200 Zénith,CH20,L,L,P,1,,,,,,,,,,,,
+HEINTZ,HEINTZ,1,Zénith,CH20,L,L,P,1,,,,,,,,,,,,,CH-200 Zénith
 HAWKER,HAWKER,0,Hurricane,HURI,L,L,P,1,,,,,,,,,,,,
 HAWKER,HAWKER,1,Sea Hurricane,HURI,L,L,P,1,,,,,,,,,,,,,Hurricane
 HAWKER,HAWKER,0,Hunter,HUNT,L,M,J,1,,,,,,,,,,,,
@@ -8854,7 +8854,7 @@ HENDERSON,HENDERSON,0,Little Bear,J3,L,L,P,1,,,,,,,,,,,,
 HELWAN,HELWAN,0,RF-5 Sperber,RF5,L,L,P,1,,,,,,,,,,,,
 HELWAN,HELWAN,1,Sperber,RF5,L,L,P,1,,,,,,,,,,,,,RF-5 Sperber
 HAGGLUND,HAGGLUND,0,Bestmann,BU81,L,L,P,1,,,,,,,,,,,,
-HAGGLUND,HAGGLUND,1,B�-181 Bestmann,BU81,L,L,P,1,,,,,,,,,,,,,Bestmann
+HAGGLUND,HAGGLUND,1,Bü-181 Bestmann,BU81,L,L,P,1,,,,,,,,,,,,,Bestmann
 HUNTING PERCIVAL,HUNTING PERCIVAL,0,Jet Provost,JPRO,L,L,J,1,,,,,,,,,,,,
 HUNTING PERCIVAL,HUNTING PERCIVAL,1,P-84 Jet Provost,JPRO,L,L,J,1,,,,,,,,,,,,,Jet Provost
 HUNTING PERCIVAL,HUNTING PERCIVAL,0,P-66 Pembroke,PEMB,L,L,P,2,,,,,,,,,,,,
@@ -9159,8 +9159,8 @@ SKYSTAR,SKYSTAR,0,Kitfox,FOX,L,L,P,1,,,,,,,,,,,,
 SKYSTAR,SKYSTAR,0,Kitfox Vixen,VIX,L,L,P,1,,,,,,,,,,,,
 SKYSTAR,SKYSTAR,1,Kitfox Voyager,VIX,L,L,P,1,,,,,,,,,,,,,Kitfox Vixen
 SKYSTAR,SKYSTAR,0,Pulsar,PULS,L,L,P,1,,,,,,,,,,,,
-SIRAVIA,SIRAVIA,0,MJ-22 Temp�te,MJ2,L,L,P,1,,,,,,,,,,,,
-SIRAVIA,SIRAVIA,1,Temp�te,MJ2,L,L,P,1,,,,,,,,,,,,,MJ-22 Temp�te
+SIRAVIA,SIRAVIA,0,MJ-22 Tempête,MJ2,L,L,P,1,,,,,,,,,,,,
+SIRAVIA,SIRAVIA,1,Tempête,MJ2,L,L,P,1,,,,,,,,,,,,,MJ-22 Tempête
 SCANOR,SCANOR,0,CP-301 Emeraude,CP30,L,L,P,1,,,,,,,,,,,,
 SCANOR,SCANOR,1,Emeraude,CP30,L,L,P,1,,,,,,,,,,,,,CP-301 Emeraude
 SNOBIRD,SNOBIRD,0,636 Snobird Adventurer,SNAD,G,L,P,1,,,,,,,,,,,,
@@ -9381,7 +9381,7 @@ SOCATA,SOCATA,1,MS-884 Rallye Minerva,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
 SOCATA,SOCATA,1,Rallye 100,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
 SOCATA,SOCATA,1,MS-892 Rallye Commodore,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
 SOCATA,SOCATA,1,MS-880 Rallye 100,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
-SOCATA,SOCATA,1,Gal�rien,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
+SOCATA,SOCATA,1,Galérien,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
 SOCATA,SOCATA,1,Garnement,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
 SOCATA,SOCATA,1,Rallye 235,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
 SOCATA,SOCATA,1,Galopin,RALL,L,L,P,1,,,,,,,,,,,,,Gabier
@@ -9505,7 +9505,7 @@ SPORTAVIA-PUTZER,SPORTAVIA-PUTZER,0,RS-180 Sportsman,RS18,L,L,P,1,,,,,,,,,,,,
 SPORTAVIA-PUTZER,SPORTAVIA-PUTZER,1,Sportsman,RS18,L,L,P,1,,,,,,,,,,,,,RS-180 Sportsman
 SPORTAVIA-PUTZER,SPORTAVIA-PUTZER,0,Milan,SF31,L,L,P,1,,,,,,,,,,,,
 SPORTAVIA-PUTZER,SPORTAVIA-PUTZER,1,SFS-31 Milan,SF31,L,L,P,1,,,,,,,,,,,,,Milan
-SMAN,SMAN,0,P�trel,PETR,A,L,P,1,,,,,,,,,,,,
+SMAN,SMAN,0,Pétrel,PETR,A,L,P,1,,,,,,,,,,,,
 SLIPSTREAM,SLIPSTREAM,0,SkyQuest,SQES,L,L,P,2,,,,,,,,,,,,
 SLIPSTREAM,SLIPSTREAM,0,Dragonfly,DFLY,L,L,P,1,,,,,,,,,,,,
 SLIPSTREAM,SLIPSTREAM,0,SkyBlaster,SBLS,L,L,P,2,,,,,,,,,,,,
@@ -10053,47 +10053,47 @@ ZLIN,ZLIN,1,Z-400 Rhino,SM92,L,L,P,1,,,,,,,,,,,,,Rhino
 ZLIN,ZLIN,0,Savage,SAVG,L,L,P,1,,,,,,,,,,,,
 ZENAIR,ZENAIR,0,CH-300 Tri-Z,CH30,L,L,P,1,,,,,,,,,,,,
 ZENAIR,ZENAIR,1,Tri-Z,CH30,L,L,P,1,,,,,,,,,,,,,CH-300 Tri-Z
-ZENAIR,ZENAIR,1,CH-300 Tri-Z�nith,CH30,L,L,P,1,,,,,,,,,,,,,CH-300 Tri-Z
-ZENAIR,ZENAIR,1,Tri-Z�nith,CH30,L,L,P,1,,,,,,,,,,,,,CH-300 Tri-Z
+ZENAIR,ZENAIR,1,CH-300 Tri-Zénith,CH30,L,L,P,1,,,,,,,,,,,,,CH-300 Tri-Z
+ZENAIR,ZENAIR,1,Tri-Zénith,CH30,L,L,P,1,,,,,,,,,,,,,CH-300 Tri-Z
 ZENAIR,ZENAIR,0,CH-180 Super Acro-Z,CH18,L,L,P,1,,,,,,,,,,,,
-ZENAIR,ZENAIR,1,CH-180 Super Acro-Z�nith,CH18,L,L,P,1,,,,,,,,,,,,,CH-180 Super Acro-Z
+ZENAIR,ZENAIR,1,CH-180 Super Acro-Zénith,CH18,L,L,P,1,,,,,,,,,,,,,CH-180 Super Acro-Z
 ZENAIR,ZENAIR,1,Super Acro-Z,CH18,L,L,P,1,,,,,,,,,,,,,CH-180 Super Acro-Z
-ZENAIR,ZENAIR,1,Super Acro-Z�nith,CH18,L,L,P,1,,,,,,,,,,,,,CH-180 Super Acro-Z
+ZENAIR,ZENAIR,1,Super Acro-Zénith,CH18,L,L,P,1,,,,,,,,,,,,,CH-180 Super Acro-Z
 ZENAIR,ZENAIR,0,CH-620 Gemini,CH62,L,L,P,2,,,,,,,,,,,,
 ZENAIR,ZENAIR,1,Gemini,CH62,L,L,P,2,,,,,,,,,,,,,CH-620 Gemini
 ZENAIR,ZENAIR,0,Acro-Z,CH15,L,L,P,1,,,,,,,,,,,,
-ZENAIR,ZENAIR,1,Acro-Z�nith,CH15,L,L,P,1,,,,,,,,,,,,,Acro-Z
+ZENAIR,ZENAIR,1,Acro-Zénith,CH15,L,L,P,1,,,,,,,,,,,,,Acro-Z
 ZENAIR,ZENAIR,1,CH-150 Acro-Z,CH15,L,L,P,1,,,,,,,,,,,,,Acro-Z
-ZENAIR,ZENAIR,1,CH-150 Acro-Z�nith,CH15,L,L,P,1,,,,,,,,,,,,,Acro-Z
+ZENAIR,ZENAIR,1,CH-150 Acro-Zénith,CH15,L,L,P,1,,,,,,,,,,,,,Acro-Z
 ZENAIR,ZENAIR,0,CH-750 Stol,CH75,L,L,P,1,,,,,,,,,,,,
 ZENAIR,ZENAIR,1,Stol,CH75,L,L,P,1,,,,,,,,,,,,,CH-750 Stol
 ZENAIR,ZENAIR,1,CH-750 Cruzer,CH75,L,L,P,1,,,,,,,,,,,,,CH-750 Stol
 ZENAIR,ZENAIR,1,Cruzer,CH75,L,L,P,1,,,,,,,,,,,,,CH-750 Stol
 ZENAIR,ZENAIR,0,Cricri,MC10,L,L,P,2,,,,,,,,,,,,
 ZENAIR,ZENAIR,1,MC-12 Cricri,MC10,L,L,P,2,,,,,,,,,,,,,Cricri
-ZENAIR,ZENAIR,0,CH-200 Z�nith,CH20,L,L,P,1,,,,,,,,,,,,
-ZENAIR,ZENAIR,1,Z�nith (CH-200),CH20,L,L,P,1,,,,,,,,,,,,,CH-200 Z�nith
+ZENAIR,ZENAIR,0,CH-200 Zénith,CH20,L,L,P,1,,,,,,,,,,,,
+ZENAIR,ZENAIR,1,Zénith (CH-200),CH20,L,L,P,1,,,,,,,,,,,,,CH-200 Zénith
 ZENAIR,ZENAIR,0,CH-600 Zodiac,CH60,L,L,P,1,,,,,,,,,,,,
 ZENAIR,ZENAIR,1,Zodiac (CH-600/601),CH60,L,L,P,1,,,,,,,,,,,,,CH-600 Zodiac
 ZENAIR,ZENAIR,1,Super Zodiac,CH60,L,L,P,1,,,,,,,,,,,,,CH-600 Zodiac
 ZENAIR,ZENAIR,1,CH-601 Super Zodiac,CH60,L,L,P,1,,,,,,,,,,,,,CH-600 Zodiac
 ZENAIR,ZENAIR,1,CH-601 Zodiac,CH60,L,L,P,1,,,,,,,,,,,,,CH-600 Zodiac
-ZENAIR,ZENAIR,0,CH-50 Mini Z�nith,CH50,L,L,P,1,,,,,,,,,,,,
-ZENAIR,ZENAIR,1,CH-50 Mini-Z,CH50,L,L,P,1,,,,,,,,,,,,,CH-50 Mini Z�nith
-ZENAIR,ZENAIR,1,Mini Z�nith,CH50,L,L,P,1,,,,,,,,,,,,,CH-50 Mini Z�nith
-ZENAIR,ZENAIR,1,Mini-Z,CH50,L,L,P,1,,,,,,,,,,,,,CH-50 Mini Z�nith
+ZENAIR,ZENAIR,0,CH-50 Mini Zénith,CH50,L,L,P,1,,,,,,,,,,,,
+ZENAIR,ZENAIR,1,CH-50 Mini-Z,CH50,L,L,P,1,,,,,,,,,,,,,CH-50 Mini Zénith
+ZENAIR,ZENAIR,1,Mini Zénith,CH50,L,L,P,1,,,,,,,,,,,,,CH-50 Mini Zénith
+ZENAIR,ZENAIR,1,Mini-Z,CH50,L,L,P,1,,,,,,,,,,,,,CH-50 Mini Zénith
 ZENAIR,ZENAIR,0,CH-801 Stol,CH80,L,L,P,1,,,,,,,,,,,,
 ZENAIR,ZENAIR,1,Stol (CH-801),CH80,L,L,P,1,,,,,,,,,,,,,CH-801 Stol
 ZENAIR,ZENAIR,0,CH-701 Stol,CH70,L,L,P,1,,,,,,,,,,,,
 ZENAIR,ZENAIR,1,Stol (CH-701),CH70,L,L,P,1,,,,,,,,,,,,,CH-701 Stol
 ZENAIR,ZENAIR,0,CH-100 Mono-Z,CH10,L,L,P,1,,,,,,,,,,,,
-ZENAIR,ZENAIR,1,Mono-Z�nith,CH10,L,L,P,1,,,,,,,,,,,,,CH-100 Mono-Z
-ZENAIR,ZENAIR,1,CH-100 Mono-Z�nith,CH10,L,L,P,1,,,,,,,,,,,,,CH-100 Mono-Z
+ZENAIR,ZENAIR,1,Mono-Zénith,CH10,L,L,P,1,,,,,,,,,,,,,CH-100 Mono-Z
+ZENAIR,ZENAIR,1,CH-100 Mono-Zénith,CH10,L,L,P,1,,,,,,,,,,,,,CH-100 Mono-Z
 ZENAIR,ZENAIR,1,Mono-Z,CH10,L,L,P,1,,,,,,,,,,,,,CH-100 Mono-Z
-ZENAIR,ZENAIR,0,CH-250 Z�nith,CH25,L,L,P,1,,,,,,,,,,,,
-ZENAIR,ZENAIR,1,Z�nith (CH-250),CH25,L,L,P,1,,,,,,,,,,,,,CH-250 Z�nith
-ZENAIR,ZENAIR,0,CH-2000 Z�nith,CH2T,L,L,P,1,,,,,,,,,,,,
-ZENAIR,ZENAIR,1,Z�nith (CH-2000),CH2T,L,L,P,1,,,,,,,,,,,,,CH-2000 Z�nith
+ZENAIR,ZENAIR,0,CH-250 Zénith,CH25,L,L,P,1,,,,,,,,,,,,
+ZENAIR,ZENAIR,1,Zénith (CH-250),CH25,L,L,P,1,,,,,,,,,,,,,CH-250 Zénith
+ZENAIR,ZENAIR,0,CH-2000 Zénith,CH2T,L,L,P,1,,,,,,,,,,,,
+ZENAIR,ZENAIR,1,Zénith (CH-2000),CH2T,L,L,P,1,,,,,,,,,,,,,CH-2000 Zénith
 ZENAIR,ZENAIR,0,CH-640 Zodiac,CH64,L,L,P,1,,,,,,,,,,,,
 ZENAIR,ZENAIR,1,Zodiac (CH-640),CH64,L,L,P,1,,,,,,,,,,,,,CH-640 Zodiac
 ZENITH,ZENITH,0,CH-620 Gemini,CH62,L,L,P,2,,,,,,,,,,,,
